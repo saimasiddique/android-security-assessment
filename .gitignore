@@ -8,3 +8,10 @@ __pycache__/
 *.log
 private/
 .DS_Store
+
+# Original coursework and local runtime artifacts
+*.pdf
+*.docx
+*.class
+*.db
+*.apk
