@@ -1,6 +1,4 @@
-# Android security assessment | ICT 6109
-
-**Saima Siddique Tashfia · IICT, BUET · Ethical Hacking · Group Assignment 01**
+# Android security assessment 
 
 The assessment examined how DIVA, an Android training app, handled test data in logs, local preferences and database queries. The course report documents runtime observations with Logcat, Frida and RMS. The examples here turn those observations into repeatable checks using synthetic data.
 
